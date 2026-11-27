@@ -7,16 +7,18 @@ import org.jetbrains.annotations.PropertyKey
 @NonNls
 private const val BUNDLE = "messages.DependencyHelperBundle"
 
-object DependencyHelperBundle : DynamicBundle(BUNDLE) {
+object DependencyHelperBundle {
+
+    private val bundle = DynamicBundle(DependencyHelperBundle::class.java, BUNDLE)
 
     operator fun get(@PropertyKey(resourceBundle = BUNDLE) key: String, vararg params: Any) =
-        getMessage(key, *params)
+        bundle.getMessage(key, *params)
 
     @JvmStatic
     fun message(@PropertyKey(resourceBundle = BUNDLE) key: String, vararg params: Any) =
-        getMessage(key, *params)
+        bundle.getMessage(key, *params)
 
     @JvmStatic
     fun messagePointer(@PropertyKey(resourceBundle = BUNDLE) key: String, vararg params: Any) =
-        getLazyMessage(key, *params)
+        bundle.getLazyMessage(key, *params)
 }
