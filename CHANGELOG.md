@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-15
+
+### Fixed
+
+- Fix deprecated API usages
+
 ## [1.1.0] - 2026-11-27
 
 ### Fixed
@@ -56,7 +62,8 @@
 
 - Initial release of IntelliJ Dependency Helper Plugin. support Maven and Gradle dependency analysis and package search, Npm package.json version hints.
 
-[Unreleased]: https://github.com/knife-fish/intellij-plugin-dependency-helper/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/knife-fish/intellij-plugin-dependency-helper/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/knife-fish/intellij-plugin-dependency-helper/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/knife-fish/intellij-plugin-dependency-helper/compare/v1.0.5...v1.1.0
 [1.0.5]: https://github.com/knife-fish/intellij-plugin-dependency-helper/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/knife-fish/intellij-plugin-dependency-helper/compare/v1.0.3...v1.0.4
